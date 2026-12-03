@@ -1,0 +1,10 @@
+{
+  "id": "project-color-manager",
+  "name": "Project Color Manager",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "documentation": "README.md",
+  "description": "Project colors for the macOS ChatGPT/Codex sidebar.",
+  "dynamicLoadable": true,
+  "dynamicUnloadable": true
+}
